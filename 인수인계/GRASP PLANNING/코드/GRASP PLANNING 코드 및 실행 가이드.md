@@ -21,7 +21,7 @@
 
 ## 2. 준비
 
-- 새 PC 전체 설치: [새 PC 설치 및 다운로드](%EC%83%88%20PC%20%EC%84%A4%EC%B9%98%20%EB%B0%8F%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C.md)
+- 새 PC 전체 설치: [최상위 안내사항](../00%20%EC%95%88%EB%82%B4%EC%82%AC%ED%95%AD.md#%EC%84%A4%EC%B9%98-%EB%B0%8F-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C)
 
 - 설치 기준: [원본 README](https://github.com/gist-ailab/AILAB-summer-school-2026/blob/bc1c23860ec8db0482c285e614233705d4f04be1/README.md) / [의존성](https://github.com/gist-ailab/AILAB-summer-school-2026/blob/bc1c23860ec8db0482c285e614233705d4f04be1/requirements.txt)
 - 실행 위치: `04 스터디/AILAB 2026 여름학교/code/AILAB-summer-school-2026-main/`
