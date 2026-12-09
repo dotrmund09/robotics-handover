@@ -1,0 +1,32 @@
+width: 640
+height: 480
+intrinsic_matrix:
+- - 244.33309936523438
+  - 0.0
+  - 320.0
+- - 0.0
+  - 244.33309936523438
+  - 240.0
+- - 0.0
+  - 0.0
+  - 1.0
+camera_convention: ros
+camera_position_world:
+- -0.11999999731779099
+- -0.11999999731779099
+- 1.3200000524520874
+camera_quaternion_world_wxyz:
+- -0.35227957367897034
+- 0.855536162853241
+- -0.35227951407432556
+- 0.14091180264949799
+target_object_position_world:
+- -0.0002772386942524463
+- -0.0005236913566477597
+- 1.0312997102737427
+depth_type: distance_to_image_plane
+pointcloud_frame: World
+pointcloud_points: 190325
+depth_visualization_range_m:
+- 0.05
+- 2.0

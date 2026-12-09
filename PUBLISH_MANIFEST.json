@@ -1,0 +1,257 @@
+{
+  "published_scope": "All files under the vault's 인수인계 directory; no private vault history",
+  "source_file_count": 35,
+  "upstream_code_repository": "gist-ailab/AILAB-summer-school-2026",
+  "upstream_code_reference": "bc1c23860ec8db0482c285e614233705d4f04be1",
+  "outside_vault_note_references_not_included": [
+    "1주차 MATLAB 코드 분류",
+    "1주차 Vision 자료와 코드 대응"
+  ],
+  "files": [
+    {
+      "path": "인수인계/GRASP PLANNING/00 안내사항.md",
+      "size_bytes": 1938,
+      "sha256": "b6f9138b3effa1079871ec116b5b57a75b205e104a871659d3310fea78f073fa",
+      "source_sha256": "84022524950daa16995130b1e7d222f455d3a2ecb39ca601614f969c1ab7b01f",
+      "markdown_exported": true
+    },
+    {
+      "path": "인수인계/GRASP PLANNING/자료/2026여름학교_Day2_3, 4교시 (watermark).pdf",
+      "size_bytes": 5206454,
+      "sha256": "46c92a620e40b38418c6b1dd891981aa250d3e551f7bca6c66cce9da08d65512",
+      "source_sha256": "46c92a620e40b38418c6b1dd891981aa250d3e551f7bca6c66cce9da08d65512",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/GRASP PLANNING/자료/3D Point Cloud 기반 파지 정리.md",
+      "size_bytes": 1362,
+      "sha256": "551becaeb7508d876ab9e657c5843a485d713777fda91574beeaf1ff9132a9e5",
+      "source_sha256": "a741caeec7cd4c1b53d632d4da9536fa07ab5ab80e1872fcdc04396ddc456e5c",
+      "markdown_exported": true
+    },
+    {
+      "path": "인수인계/GRASP PLANNING/코드/GRASP PLANNING 코드 및 실행 가이드.md",
+      "size_bytes": 4220,
+      "sha256": "8b16fc04100e3d5f38f577e75d6b29bf52e6b40b03304655689a4e6296f418af",
+      "source_sha256": "49a10e7700b9a4adbcbdaee06d24a0e86420d82d38c5b9ba84c86eb59e58e039",
+      "markdown_exported": true
+    },
+    {
+      "path": "인수인계/GRASP PLANNING/코드/새 PC 설치 및 다운로드.md",
+      "size_bytes": 3593,
+      "sha256": "a46a02e340087a28edc2c66f2178487edb051ee4451d88814aab096b8db268ad",
+      "source_sha256": "bcb80779c23b2c5804727e5962dadf1008243ff0f14840a9927837556138008d",
+      "markdown_exported": true
+    },
+    {
+      "path": "인수인계/Isaac Sim study/1주차 COMPUTER VISION/00 안내사항.md",
+      "size_bytes": 2091,
+      "sha256": "4ebc780bc83d4e7037cb351c4c78313f20c8fc24ce9bd7bb25d8c0494117b457",
+      "source_sha256": "0061c0af5ea18781cdcc70df16a542e138c0a20ae7eed1d033e3a13e79ed8044",
+      "markdown_exported": true
+    },
+    {
+      "path": "인수인계/Isaac Sim study/1주차 COMPUTER VISION/자료/isaacsim 여름방학 스터디 1주차.pdf",
+      "size_bytes": 2244266,
+      "sha256": "9858bc6f203107fb39891a562886ea2828c4d37045dffe6c171050be16ed2898",
+      "source_sha256": "9858bc6f203107fb39891a562886ea2828c4d37045dffe6c171050be16ed2898",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/1주차 COMPUTER VISION/코드/1주차 코드 안내.md",
+      "size_bytes": 1449,
+      "sha256": "2e87690c275e5f35ce8f9eb3271e833f9fc7e122c7d07ca596311fc7c67d9f98",
+      "source_sha256": "44196937a9e3ad3304c2a702f0e6a473ec9941b8595cb9504e795c9c60c602fd",
+      "markdown_exported": true
+    },
+    {
+      "path": "인수인계/Isaac Sim study/1주차 COMPUTER VISION/코드/4view_pointcloud_fusion/multiview_fusion.py",
+      "size_bytes": 14081,
+      "sha256": "805f27e1463940815d3f04f7550fc020b88dfe49bf8d26b1a56fd2a57015679b",
+      "source_sha256": "805f27e1463940815d3f04f7550fc020b88dfe49bf8d26b1a56fd2a57015679b",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/1주차 COMPUTER VISION/코드/4view_pointcloud_fusion/requirements-fusion.txt",
+      "size_bytes": 156,
+      "sha256": "64da397889e3236626ab5d02696fa0f51ad13cb876ddb17741e7c70e44bafbfa",
+      "source_sha256": "64da397889e3236626ab5d02696fa0f51ad13cb876ddb17741e7c70e44bafbfa",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/1주차 COMPUTER VISION/코드/4view_pointcloud_fusion/sample_data/view_000/depth_m.npy",
+      "size_bytes": 1228928,
+      "sha256": "d939fc5453f277a788cf4fe7829f98080b746820d0bf5238e12cba2ca422e917",
+      "source_sha256": "d939fc5453f277a788cf4fe7829f98080b746820d0bf5238e12cba2ca422e917",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/1주차 COMPUTER VISION/코드/4view_pointcloud_fusion/sample_data/view_000/metadata.yaml",
+      "size_bytes": 571,
+      "sha256": "16e91bd4a2d91ea5dcc7dfab8b63b0bf568c323b69a3ce814f069f68e02a7279",
+      "source_sha256": "16e91bd4a2d91ea5dcc7dfab8b63b0bf568c323b69a3ce814f069f68e02a7279",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/1주차 COMPUTER VISION/코드/4view_pointcloud_fusion/sample_data/view_000/rgb.png",
+      "size_bytes": 133264,
+      "sha256": "8ffb287385ddedb665d1abe62e49143317b942be3dc2bcdb9cbe6c304857fd78",
+      "source_sha256": "8ffb287385ddedb665d1abe62e49143317b942be3dc2bcdb9cbe6c304857fd78",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/1주차 COMPUTER VISION/코드/4view_pointcloud_fusion/sample_data/view_001/depth_m.npy",
+      "size_bytes": 1228928,
+      "sha256": "296062d559ce15234cf1073a1538ae6d18ad55f24225ff33ed084e80546b04d3",
+      "source_sha256": "296062d559ce15234cf1073a1538ae6d18ad55f24225ff33ed084e80546b04d3",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/1주차 COMPUTER VISION/코드/4view_pointcloud_fusion/sample_data/view_001/metadata.yaml",
+      "size_bytes": 605,
+      "sha256": "218d5518bcd4e486d9ea2ca2d5797791d1bc03ccc4af74fc59e161a16d8d1f5c",
+      "source_sha256": "218d5518bcd4e486d9ea2ca2d5797791d1bc03ccc4af74fc59e161a16d8d1f5c",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/1주차 COMPUTER VISION/코드/4view_pointcloud_fusion/sample_data/view_001/rgb.png",
+      "size_bytes": 119947,
+      "sha256": "74321aaaaf8548350e7e62b7735e67ad0bc1d0fadb8bc3a16e81a65ad63a094d",
+      "source_sha256": "74321aaaaf8548350e7e62b7735e67ad0bc1d0fadb8bc3a16e81a65ad63a094d",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/1주차 COMPUTER VISION/코드/4view_pointcloud_fusion/sample_data/view_002/depth_m.npy",
+      "size_bytes": 1228928,
+      "sha256": "08a1e8afaadc27657b3d4fc31ba72a7de41d4b63756a8a20beff08888d66cef3",
+      "source_sha256": "08a1e8afaadc27657b3d4fc31ba72a7de41d4b63756a8a20beff08888d66cef3",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/1주차 COMPUTER VISION/코드/4view_pointcloud_fusion/sample_data/view_002/metadata.yaml",
+      "size_bytes": 606,
+      "sha256": "d0ac15c43eca2e35fa699647d69b35df86ea8c2552775cc26d2cc4f5272f8b8d",
+      "source_sha256": "d0ac15c43eca2e35fa699647d69b35df86ea8c2552775cc26d2cc4f5272f8b8d",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/1주차 COMPUTER VISION/코드/4view_pointcloud_fusion/sample_data/view_002/rgb.png",
+      "size_bytes": 121682,
+      "sha256": "e3aed8afc20ed664df924e250189fc21a4229b0d095e30d9fa6d71ce043cf750",
+      "source_sha256": "e3aed8afc20ed664df924e250189fc21a4229b0d095e30d9fa6d71ce043cf750",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/1주차 COMPUTER VISION/코드/4view_pointcloud_fusion/sample_data/view_003/depth_m.npy",
+      "size_bytes": 1228928,
+      "sha256": "7a8074b5233869b6c1d63437bd5e3fc9f2d493f71de7404dda2d089083ddff8c",
+      "source_sha256": "7a8074b5233869b6c1d63437bd5e3fc9f2d493f71de7404dda2d089083ddff8c",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/1주차 COMPUTER VISION/코드/4view_pointcloud_fusion/sample_data/view_003/metadata.yaml",
+      "size_bytes": 607,
+      "sha256": "bfaed321084f99eef0a8498eb999b7493a37293fb853d6e6f0577185d3fc16ec",
+      "source_sha256": "bfaed321084f99eef0a8498eb999b7493a37293fb853d6e6f0577185d3fc16ec",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/1주차 COMPUTER VISION/코드/4view_pointcloud_fusion/sample_data/view_003/rgb.png",
+      "size_bytes": 117955,
+      "sha256": "edd0a4218f3d7ee283de808502fff074b2cbca9403d2dd0883069802e9bb5262",
+      "source_sha256": "edd0a4218f3d7ee283de808502fff074b2cbca9403d2dd0883069802e9bb5262",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/1주차 COMPUTER VISION/코드/4view_pointcloud_fusion/sample_manifest.json",
+      "size_bytes": 2474,
+      "sha256": "1a6783921a7cf2aa523d4d9e1974bfc7b12fa2803d3befc4cada33faa50d0d12",
+      "source_sha256": "1a6783921a7cf2aa523d4d9e1974bfc7b12fa2803d3befc4cada33faa50d0d12",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/1주차 COMPUTER VISION/코드/4view_pointcloud_fusion/source_manifest.json",
+      "size_bytes": 1637,
+      "sha256": "dc9a0ce4861203a2dea2888a2364c3f7cbeb841d60cc3789a7b9c47800af4694",
+      "source_sha256": "dc9a0ce4861203a2dea2888a2364c3f7cbeb841d60cc3789a7b9c47800af4694",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/1주차 COMPUTER VISION/코드/4view_pointcloud_fusion/static_multicamera_capture.py",
+      "size_bytes": 13930,
+      "sha256": "bf90390486caeac9c5c6785af6e5ac368d907159703ade5fe08b54f843c39881",
+      "source_sha256": "bf90390486caeac9c5c6785af6e5ac368d907159703ade5fe08b54f843c39881",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/1주차 COMPUTER VISION/코드/4view_pointcloud_fusion.zip",
+      "size_bytes": 2261655,
+      "sha256": "00bf5adf936ed4fa4ccd28e7e3ec899c08b0865d5ee1f9d380a4777a9b332fee",
+      "source_sha256": "00bf5adf936ed4fa4ccd28e7e3ec899c08b0865d5ee1f9d380a4777a9b332fee",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/1주차 COMPUTER VISION/코드/4뷰 Point Cloud Fusion 새 PC 설치 및 다운로드.md",
+      "size_bytes": 10122,
+      "sha256": "7f68b00c421cdab5c435631cb24a9516804aa8cad2d2eebbc77a640eacf7c2c0",
+      "source_sha256": "b856b13208e62779c670f7092b2dbfb46566a7dea03a48664cc1980f5cea1aa8",
+      "markdown_exported": true
+    },
+    {
+      "path": "인수인계/Isaac Sim study/1주차 COMPUTER VISION/코드/4뷰 Point Cloud Fusion 실행 가이드.md",
+      "size_bytes": 8366,
+      "sha256": "78dfe388187458378c9221d0ebc3dbbecb93d56c4b857b7a90d6e0daa344bbb4",
+      "source_sha256": "aa713ec003dd0e88a60fc0992f188b071d08edf6e4618c75a1455f94a6744a9b",
+      "markdown_exported": true
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/00 안내사항.md",
+      "size_bytes": 532,
+      "sha256": "4d55ac0f7315cdd17bb193dc15a5209d72c64fdf8d96e7598e7601bb1a931f06",
+      "source_sha256": "b678c28f0e1f47ea93c3a2c36424a4003ed815e1b70164d1e69fb2546ab62cdd",
+      "markdown_exported": true
+    },
+    {
+      "path": "인수인계/Isaac Sim study/3주차 Learning-based Control/00 안내사항.md",
+      "size_bytes": 535,
+      "sha256": "ae5cf8ca46e55ae0574595898cd2723b1f7b1c893f2479d1f7245cdaecbd2441",
+      "source_sha256": "b19e1019472a2e7403c0d3f065ec82b4d1030b375a5d835518d001532b317029",
+      "markdown_exported": true
+    },
+    {
+      "path": "인수인계/MANIPULATOR/Open Manipulator/00 안내사항.md",
+      "size_bytes": 521,
+      "sha256": "0213c6d0aad0e40a1ef31653c4b21c3aea3ff62e42fd73f646a17b7ac1f26088",
+      "source_sha256": "c16b666b59e5965f4c2916f0f8d7c2c8957b6e38154ace5c83759798d5903674",
+      "markdown_exported": true
+    },
+    {
+      "path": "인수인계/MANIPULATOR/두산로보틱스 A0509/00 안내사항.md",
+      "size_bytes": 529,
+      "sha256": "c14daaa2e70cd048f4b80f1b2f1b4c74fe5efdf0c2cbe85f29126b0569d5c966",
+      "source_sha256": "287b2345179377fd607335e2e8d7100161898315f9d986ab706e24752104ff10",
+      "markdown_exported": true
+    },
+    {
+      "path": "인수인계/MANIPULATOR/두산로보틱스 A0509/Hand-eye Calibration/00 안내사항.md",
+      "size_bytes": 528,
+      "sha256": "08f78df0a12f7888e95443a745d468055247587f58f54c7e67327a2f791f4980",
+      "source_sha256": "b6de02f10697c72abd3583c3c4199da4dc70031d865d303ae24b43d6d8be286e",
+      "markdown_exported": true
+    },
+    {
+      "path": "인수인계/MANIPULATOR/두산로보틱스 A0509/Hand-eye Calibration/자료/OpenCV_Camera_Calibration_Study_EN_Illustrated 1.pdf",
+      "size_bytes": 1006195,
+      "sha256": "3d31281c3d12b4e5ca56b22c4bcc3da7c999eb95af9c8d3a5ca5afc876029377",
+      "source_sha256": "3d31281c3d12b4e5ca56b22c4bcc3da7c999eb95af9c8d3a5ca5afc876029377",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/인수인계 안내.md",
+      "size_bytes": 1696,
+      "sha256": "dfca3ba11adbaa26a9aebf3b64603fd8b123c08f92ccb8a8dd33210db5f011f9",
+      "source_sha256": "dfca3ba11adbaa26a9aebf3b64603fd8b123c08f92ccb8a8dd33210db5f011f9",
+      "markdown_exported": true
+    }
+  ]
+}

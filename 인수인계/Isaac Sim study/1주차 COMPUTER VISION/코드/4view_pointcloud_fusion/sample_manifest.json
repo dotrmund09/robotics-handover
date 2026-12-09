@@ -1,0 +1,73 @@
+{
+  "registered_on": "2026-12-10",
+  "source_directory": "/home/irl24/Downloads/AILAB-summer-school-2026-main/day2/captures/static_multicamera",
+  "included_files": "RGB, metric depth, and metadata only; no USD assets",
+  "files": [
+    {
+      "file": "sample_data/view_000/depth_m.npy",
+      "size_bytes": 1228928,
+      "sha256": "d939fc5453f277a788cf4fe7829f98080b746820d0bf5238e12cba2ca422e917"
+    },
+    {
+      "file": "sample_data/view_000/metadata.yaml",
+      "size_bytes": 571,
+      "sha256": "16e91bd4a2d91ea5dcc7dfab8b63b0bf568c323b69a3ce814f069f68e02a7279"
+    },
+    {
+      "file": "sample_data/view_000/rgb.png",
+      "size_bytes": 133264,
+      "sha256": "8ffb287385ddedb665d1abe62e49143317b942be3dc2bcdb9cbe6c304857fd78"
+    },
+    {
+      "file": "sample_data/view_001/depth_m.npy",
+      "size_bytes": 1228928,
+      "sha256": "296062d559ce15234cf1073a1538ae6d18ad55f24225ff33ed084e80546b04d3"
+    },
+    {
+      "file": "sample_data/view_001/metadata.yaml",
+      "size_bytes": 605,
+      "sha256": "218d5518bcd4e486d9ea2ca2d5797791d1bc03ccc4af74fc59e161a16d8d1f5c"
+    },
+    {
+      "file": "sample_data/view_001/rgb.png",
+      "size_bytes": 119947,
+      "sha256": "74321aaaaf8548350e7e62b7735e67ad0bc1d0fadb8bc3a16e81a65ad63a094d"
+    },
+    {
+      "file": "sample_data/view_002/depth_m.npy",
+      "size_bytes": 1228928,
+      "sha256": "08a1e8afaadc27657b3d4fc31ba72a7de41d4b63756a8a20beff08888d66cef3"
+    },
+    {
+      "file": "sample_data/view_002/metadata.yaml",
+      "size_bytes": 606,
+      "sha256": "d0ac15c43eca2e35fa699647d69b35df86ea8c2552775cc26d2cc4f5272f8b8d"
+    },
+    {
+      "file": "sample_data/view_002/rgb.png",
+      "size_bytes": 121682,
+      "sha256": "e3aed8afc20ed664df924e250189fc21a4229b0d095e30d9fa6d71ce043cf750"
+    },
+    {
+      "file": "sample_data/view_003/depth_m.npy",
+      "size_bytes": 1228928,
+      "sha256": "7a8074b5233869b6c1d63437bd5e3fc9f2d493f71de7404dda2d089083ddff8c"
+    },
+    {
+      "file": "sample_data/view_003/metadata.yaml",
+      "size_bytes": 607,
+      "sha256": "bfaed321084f99eef0a8498eb999b7493a37293fb853d6e6f0577185d3fc16ec"
+    },
+    {
+      "file": "sample_data/view_003/rgb.png",
+      "size_bytes": 117955,
+      "sha256": "edd0a4218f3d7ee283de808502fff074b2cbca9403d2dd0883069802e9bb5262"
+    }
+  ],
+  "reference_result": {
+    "views": 4,
+    "merged_scene_points": 167664,
+    "merged_object_points": 12140,
+    "parameters": "multiview_fusion.py defaults"
+  }
+}
