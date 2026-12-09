@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Fuse RGB-D captures from ``myenv.py`` in the Isaac Sim World frame.
+"""Computer Vision 1.2: fuse RGB-D captures in the Isaac Sim World frame.
 
 Input layout::
 
-    captures/multiview/view_###/
+    결과/computer_vision_1.1_rgbd/view_###/
         rgb.png
         depth_m.npy
         metadata.yaml
@@ -30,13 +30,14 @@ from scipy.spatial.transform import Rotation
 
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-DEFAULT_CAPTURE_DIR = SCRIPT_DIR / "captures" / "multiview"
-DEFAULT_VIEW_OUTPUT_DIR = Path.home() / "Desktop" / "multiview_views"
+DEFAULT_CAPTURE_DIR = SCRIPT_DIR / "결과" / "computer_vision_1.1_rgbd"
+DEFAULT_OUTPUT_DIR = SCRIPT_DIR / "결과" / "computer_vision_1.2_fusion" / "fusion"
+DEFAULT_VIEW_OUTPUT_DIR = SCRIPT_DIR / "결과" / "computer_vision_1.2_fusion" / "views"
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Fuse myenv RGB-D captures into World-frame point clouds."
+        description="Computer Vision 1.2: fuse RGB-D captures into World-frame point clouds."
     )
     parser.add_argument(
         "--input-dir",
@@ -47,8 +48,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--output-dir",
         type=Path,
-        default=None,
-        help="Output directory (default: <input-dir>/fusion).",
+        default=DEFAULT_OUTPUT_DIR,
+        help="Output directory (default: ./결과/computer_vision_1.2_fusion/fusion).",
     )
     parser.add_argument(
         "--view-output-dir",
@@ -56,7 +57,7 @@ def parse_args() -> argparse.Namespace:
         default=DEFAULT_VIEW_OUTPUT_DIR,
         help=(
             "Directory for per-view RGB, colored depth, and reconstructed "
-            "point clouds (default: ~/Desktop/multiview_views)."
+            "point clouds (default: ./결과/computer_vision_1.2_fusion/views)."
         ),
     )
     parser.add_argument("--min-depth", type=float, default=0.05)
@@ -270,11 +271,7 @@ def main() -> None:
     args = parse_args()
     input_dir = args.input_dir.resolve()
     view_output_dir = args.view_output_dir.expanduser().resolve()
-    output_dir = (
-        args.output_dir.resolve()
-        if args.output_dir is not None
-        else input_dir / "fusion"
-    )
+    output_dir = args.output_dir.expanduser().resolve()
 
     view_dirs = [Path(path) for path in sorted(glob.glob(os.fspath(input_dir / "view_*")))]
     if not view_dirs:

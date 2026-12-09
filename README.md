@@ -10,8 +10,6 @@ cd robotics-handover
 ```
 
 - 업데이트: 저장소 폴더에서 `git pull`
-- 전체 ZIP: [다운로드](https://github.com/dotrmund09/robotics-handover/archive/refs/heads/main.zip)
-- 4뷰 코드·샘플 ZIP: [다운로드](https://raw.githubusercontent.com/dotrmund09/robotics-handover/main/%EC%9D%B8%EC%88%98%EC%9D%B8%EA%B3%84/Isaac%20Sim%20study/1%EC%A3%BC%EC%B0%A8%20COMPUTER%20VISION/%EC%BD%94%EB%93%9C/4view_pointcloud_fusion.zip)
 
 ## 프로젝트별 시작점
 
@@ -40,7 +38,7 @@ cd robotics-handover
 
 ## 수록 범위
 
-- 원본 Vault의 `인수인계/` 전체 / PDF·코드·샘플·배포 ZIP 포함
+- 인수인계 자료와 실행 코드는 Git으로 다운로드
 - Markdown: GitHub 링크 변환·공통 설치 임베드 펼침
 - GRASP PLANNING 외부 코드: 확인된 공개 원본 저장소의 파일로 연결
 - 폴더 밖 스터디 참고 노트: `별도 Vault 참고 노트` 표시

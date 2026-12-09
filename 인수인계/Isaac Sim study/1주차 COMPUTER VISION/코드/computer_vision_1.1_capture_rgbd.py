@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Capture four synchronized RGB-D views without a robot arm.
+"""Computer Vision 1.1: capture four synchronized RGB-D views.
+
+Default output: ./결과/computer_vision_1.1_rgbd/view_###/.
+Next step: computer_vision_1.2_fuse_pointclouds.py.
 
 The four fixed cameras use the exact view positions requested by ``myenv.py``.
 They are specified directly in the World frame using the ROS optical
@@ -28,7 +31,7 @@ from isaaclab.app import AppLauncher
 
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-DEFAULT_OUTPUT_DIR = SCRIPT_DIR / "captures" / "static_multicamera"
+DEFAULT_OUTPUT_DIR = SCRIPT_DIR / "결과" / "computer_vision_1.1_rgbd"
 
 parser = argparse.ArgumentParser(
     description="Capture four synchronized fixed-camera RGB-D views without Franka."
