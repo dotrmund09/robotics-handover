@@ -10,16 +10,16 @@
   "files": [
     {
       "path": "인수인계/AGENTS.md",
-      "size_bytes": 1226,
-      "sha256": "180ee7b5edf27d552d9444a58041feea551a3dc5e2cd6b1b49fa9656fb0dce35",
-      "source_sha256": "180ee7b5edf27d552d9444a58041feea551a3dc5e2cd6b1b49fa9656fb0dce35",
+      "size_bytes": 1267,
+      "sha256": "0135e9cd43a351da88cfdb784c52f088e3590a699e3a4bdc018bcd76ff58999a",
+      "source_sha256": "0135e9cd43a351da88cfdb784c52f088e3590a699e3a4bdc018bcd76ff58999a",
       "markdown_exported": true
     },
     {
       "path": "인수인계/GRASP PLANNING/00 안내사항.md",
-      "size_bytes": 5620,
-      "sha256": "140c9ecdf61f3190fcad3365a3afda868a5af270eaf5899986b2524d5a26b417",
-      "source_sha256": "777db6df04077800bd31bfafe66c9ad8b3e07d9f0971444325c65fa7f315ffb6",
+      "size_bytes": 4046,
+      "sha256": "a5ac4c40da76cfdf28d4f250d109fadd045f83c45807de0ca43af3300c0dd631",
+      "source_sha256": "91a525ea70df01cd95d1a206dff8d923ca3a6f5d9e07c2d1d6363f9f1f023ea4",
       "markdown_exported": true
     },
     {
@@ -52,9 +52,9 @@
     },
     {
       "path": "인수인계/Isaac Sim study/1주차 COMPUTER VISION/00 안내사항.md",
-      "size_bytes": 8678,
-      "sha256": "0adb7bfab56365ba4afe255200104bd67ba0353bed3a5983ca383dda512a86a9",
-      "source_sha256": "6d62971fe0c4fd5f35298e5c8e159e789fd97bd8d9d66aabb6e82e760c870d80",
+      "size_bytes": 7120,
+      "sha256": "33d5333c6431152a6b3c6e5488761b09e58545090af605165d9bc671811f7843",
+      "source_sha256": "ab79bd121e05c0a2dedb05c97b2eb6404eda5d4b4eaddd1b5fa9a804b3407426",
       "markdown_exported": true
     },
     {
@@ -94,37 +94,44 @@
     },
     {
       "path": "인수인계/Isaac Sim study/2주차 Model-based Control/00 안내사항.md",
-      "size_bytes": 1455,
-      "sha256": "ef2b18d3ddaeea8ab4c5912f77918f96b2f384b6c0d7c1239d317d579c960fc2",
-      "source_sha256": "4365ed18304991fa98e7fd8b8a924485bf7d97725a4cecf82b5f8fde9637fc97",
+      "size_bytes": 1600,
+      "sha256": "f9565fb8057fa30f6454074287e1f5b19165cb0a0401b15ca9a0cc6c3d2e687a",
+      "source_sha256": "bf20b8c74ece6dd484264bc86dd0cc680ea1968a2fdcdfd626913fb9f00bcd82",
       "markdown_exported": true
     },
     {
       "path": "인수인계/Isaac Sim study/3주차 Learning-based Control/00 안내사항.md",
-      "size_bytes": 1458,
-      "sha256": "e27d21390eff09d6614a9c25347653feb8beff7fe32187de8c243599fa798078",
-      "source_sha256": "00bda6ec458a34a0ced6d0501b1cc2af51ea7796ac4fef5286a8cc661fe938e3",
+      "size_bytes": 1603,
+      "sha256": "f6c910193f03e7c7e146d57f5368be601170c5aa0885f234017ec5338b100188",
+      "source_sha256": "407f41759481d1d10d9c71885cba6782483b09ddad277fbbb15da500e2efdb89",
+      "markdown_exported": true
+    },
+    {
+      "path": "인수인계/Isaac Sim 및 Isaac Lab 설치.md",
+      "size_bytes": 2407,
+      "sha256": "4f4d3c3bc02c78676711b16a23670b8d9c11066d33fed6fafcfe9123513c4784",
+      "source_sha256": "4f4d3c3bc02c78676711b16a23670b8d9c11066d33fed6fafcfe9123513c4784",
       "markdown_exported": true
     },
     {
       "path": "인수인계/MANIPULATOR/Open Manipulator/00 안내사항.md",
-      "size_bytes": 1444,
-      "sha256": "909bb9fbb1343d220a684e79cd23c6ffbcac922655b3f64fe3e6905888e07522",
-      "source_sha256": "4fc5356574bacba431e2ecc5ed11986d8a05e6486b30de3057678e93449262d8",
+      "size_bytes": 1589,
+      "sha256": "07c32328749a2ed25e1f85c0f2cbbd6eb48cde86346f83c613ad7b7f84ccb247",
+      "source_sha256": "d564c329fc6457ff040ce0328939b94857b806ed38e78fcc95290f145d9a8e7f",
       "markdown_exported": true
     },
     {
       "path": "인수인계/MANIPULATOR/두산로보틱스 A0509/00 안내사항.md",
-      "size_bytes": 1452,
-      "sha256": "cb2298e7578f88cc769f23e0e7ccb97725303b0fba7bab0f8a0e05900c123284",
-      "source_sha256": "fea2693b16d4c93a189fa50b100a9219ad4bfc27458394be4bbe0ad190576149",
+      "size_bytes": 1597,
+      "sha256": "19aa04b3f10b5d81d887e98f8de45e4285e9718b3a437933f242fc2644c18822",
+      "source_sha256": "ea67c89d005dc7d395a8d2084b19d1e07a89e9ad5844c09398bcbe842ba1fe45",
       "markdown_exported": true
     },
     {
       "path": "인수인계/MANIPULATOR/두산로보틱스 A0509/Hand-eye Calibration/00 안내사항.md",
-      "size_bytes": 1577,
-      "sha256": "9b15cc49f04e38f6c40bb1b5f1cae1d8e7f1abfcc52fc7edace72032b08c3744",
-      "source_sha256": "15864599ff6de2823439b9ad7fc3d0cbe54e4128bd8e95247f210248f26b5a12",
+      "size_bytes": 1725,
+      "sha256": "1ad13e521b1958d14b0ef7c86d179365ecba704d621ea0a63aaad875753eafb4",
+      "source_sha256": "09d5b30c2810b9838ac00a3dbaba2cc0ec28b3bc8824c8173ad73fcb4637035a",
       "markdown_exported": true
     },
     {
@@ -135,24 +142,17 @@
       "markdown_exported": false
     },
     {
-      "path": "인수인계/공통/Isaac Sim 및 Isaac Lab 설치.md",
-      "size_bytes": 2398,
-      "sha256": "2a225d5b4a80281af3516cbab236817c998dc6ed817cea8bb4cd42de10065292",
-      "source_sha256": "2a225d5b4a80281af3516cbab236817c998dc6ed817cea8bb4cd42de10065292",
-      "markdown_exported": true
-    },
-    {
       "path": "인수인계/공통/프로젝트 안내사항 템플릿.md",
-      "size_bytes": 2305,
-      "sha256": "497c797c3b0723cf52b17e651a589aa45a841d7a8587f0f8f640e81ac1cef1a9",
-      "source_sha256": "90feba8744e58438fb01e4fba242820b3974218d57ec9b92090394bb58f8b128",
+      "size_bytes": 2304,
+      "sha256": "e5fc50e9e85cf4bd098c8553c520bb8492c8bb634d37c4ce6a26e0f83d314d52",
+      "source_sha256": "e4764e761bb5c67190af0e001df5860117c89adad1638a8f7027e559156b2797",
       "markdown_exported": true
     },
     {
       "path": "인수인계/인수인계 안내.md",
-      "size_bytes": 4633,
-      "sha256": "1c984d217af5e0a0b319cc415eb7e525fa61b0ceaa55f50275b647e076c6b0cb",
-      "source_sha256": "8dcfaafc3132b7c608d45aac1e7b996d2dcb1699196c71ef98fbbdffc931b6de",
+      "size_bytes": 4856,
+      "sha256": "bc6cc055d5a7bc0c815abca70d47f402141b7108b3183c78a9dd9348fdc8e825",
+      "source_sha256": "24fa503a5dbcce48c6c289f74ad1d9c393c61b1fc032a9c5dfca034374f32dcd",
       "markdown_exported": true
     }
   ]

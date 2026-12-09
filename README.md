@@ -2,6 +2,8 @@
 
 - 대상: 로봇 비전·파지 계획·매니퓰레이터 학습 자료
 
+- 공통 환경: [Isaac Sim 및 Isaac Lab 설치](%EC%9D%B8%EC%88%98%EC%9D%B8%EA%B3%84/Isaac%20Sim%20%EB%B0%8F%20Isaac%20Lab%20%EC%84%A4%EC%B9%98.md)
+
 ## 다운로드
 
 ```bash
@@ -10,7 +12,6 @@ cd robotics-handover
 ```
 
 - 업데이트: 저장소 폴더에서 `git pull`
-
 ## 프로젝트별 시작점
 
 - 기본 위치: 각 프로젝트 최상위 `00 안내사항.md`
@@ -34,12 +35,10 @@ cd robotics-handover
 4. 설치·다운로드·실행·검증 상태 기록
 5. 공개용 사본 갱신 → commit·push / 이 목록에 프로젝트 자동 추가
 
-- 공통 환경: [Isaac Sim 및 Isaac Lab 설치](%EC%9D%B8%EC%88%98%EC%9D%B8%EA%B3%84/%EA%B3%B5%ED%86%B5/Isaac%20Sim%20%EB%B0%8F%20Isaac%20Lab%20%EC%84%A4%EC%B9%98.md)
-
 ## 수록 범위
 
-- 인수인계 자료와 실행 코드는 Git으로 다운로드
-- Markdown: GitHub 링크 변환·공통 설치 임베드 펼침
+- 원본 Vault의 `인수인계/` 전체 / PDF·코드·샘플 포함
+- Markdown: GitHub 링크 변환
 - GRASP PLANNING 외부 코드: 확인된 공개 원본 저장소의 파일로 연결
 - 폴더 밖 스터디 참고 노트: `별도 Vault 참고 노트` 표시
 - 미작성 프로젝트: `작성 예정` 유지 / 확인하지 않은 실행 결과는 추가하지 않음
