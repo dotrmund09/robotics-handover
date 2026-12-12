@@ -1,0 +1,660 @@
+#usda 1.0
+(
+    customLayerData = {
+        dictionary cameraSettings = {
+            dictionary Front = {
+                double3 position = (5, 0, 0)
+                double radius = 5
+            }
+            dictionary Perspective = {
+                double3 position = (5, 5, 5)
+                double3 target = (-3.978038431995401e-8, -3.978038254359717e-8, 7.956076863990802e-8)
+            }
+            dictionary Right = {
+                double3 position = (0, -5, 0)
+                double radius = 5
+            }
+            dictionary Top = {
+                double3 position = (0, 0, 5)
+                double radius = 5
+            }
+            string boundCamera = "/OmniverseKit_Persp"
+        }
+        dictionary omni_layer = {
+            dictionary locked = {
+            }
+            dictionary muteness = {
+            }
+        }
+        dictionary renderSettings = {
+        }
+    }
+    defaultPrim = "manipulator_3dof"
+    endTimeCode = 1000000
+    metersPerUnit = 1
+    startTimeCode = 0
+    timeCodesPerSecond = 60
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+}
+
+def Xform "Environment"
+{
+    quatd xformOp:orient = (1, 0, 0, 0)
+    double3 xformOp:scale = (1, 1, 1)
+    double3 xformOp:translate = (0, 0, 0)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+    def DistantLight "defaultLight" (
+        prepend apiSchemas = ["ShapingAPI"]
+    )
+    {
+        float inputs:angle = 1
+        float inputs:intensity = 3000
+        float inputs:shaping:cone:angle = 180
+        float inputs:shaping:cone:softness
+        float inputs:shaping:focus
+        color3f inputs:shaping:focusTint
+        asset inputs:shaping:ies:file
+        quatd xformOp:orient = (0.6532814824381883, 0.2705980500730985, 0.27059805007309845, 0.6532814824381882)
+        double3 xformOp:scale = (1, 1, 1)
+        double3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+}
+
+def "Render" (
+    hide_in_stage_window = true
+    no_delete = true
+)
+{
+    def "OmniverseKit"
+    {
+        def "HydraTextures" (
+            hide_in_stage_window = true
+            no_delete = true
+        )
+        {
+            def RenderProduct "omni_kit_widget_viewport_ViewportTexture_0" (
+                prepend apiSchemas = ["OmniRtxSettingsCommonAdvancedAPI_1", "OmniRtxSettingsRtAdvancedAPI_1", "OmniRtxSettingsPtAdvancedAPI_1", "OmniRtxPostColorGradingAPI_1", "OmniRtxPostChromaticAberrationAPI_1", "OmniRtxPostBloomPhysicalAPI_1", "OmniRtxPostMatteObjectAPI_1", "OmniRtxPostCompositingAPI_1", "OmniRtxPostDofAPI_1", "OmniRtxPostMotionBlurAPI_1", "OmniRtxPostTvNoiseAPI_1", "OmniRtxPostTonemapIrayReinhardAPI_1", "OmniRtxPostDebugSettingsAPI_1", "OmniRtxDebugSettingsAPI_1"]
+                hide_in_stage_window = true
+                no_delete = true
+            )
+            {
+                rel camera = </OmniverseKit_Persp>
+                token omni:rtx:background:source:texture:textureMode = "repeatMirrored"
+                token omni:rtx:background:source:type = "domeLight"
+                bool omni:rtx:material:db:nonVisualMaterialCSV:enabled = 0
+                bool omni:rtx:material:db:syncLoads = 1
+                bool omni:rtx:post:registeredCompositing:invertColorCorrection = 1
+                bool omni:rtx:post:registeredCompositing:invertToneMap = 1
+                int omni:rtx:pt:clampSpp = 64
+                bool omni:rtx:pt:lightcache:cached:dontResolveConflicts = 1
+                int omni:rtx:pt:maxSamplesPerLaunch = 2073600
+                int omni:rtx:pt:maxVolumeBounces = 4
+                int omni:rtx:pt:mgpu:maxPixelsPerRegionExponent = 12
+                int omni:rtx:pt:samplesPerIteration = 64
+                int omni:rtx:pt:samplesPerPixel = 64
+                color3f omni:rtx:rt:ambientLight:color = (0.1, 0.1, 0.1)
+                bool omni:rtx:rt:demoire = 0
+                bool omni:rtx:rt:lightcache:spatialCache:dontResolveConflicts = 1
+                bool omni:rtx:scene:hydra:materialSyncLoads = 1
+                bool omni:rtx:scene:hydra:mdlMaterialWarmup = 1
+                uint omni:rtx:viewTile:limit = 4294967295
+                rel orderedVars = </Render/Vars/LdrColor>
+                custom bool overrideClipRange = 0
+                uniform int2 resolution = (1280, 720)
+            }
+        }
+    }
+
+    def RenderSettings "OmniverseGlobalRenderSettings" (
+        prepend apiSchemas = ["OmniRtxSettingsGlobalRtAdvancedAPI_1", "OmniRtxSettingsGlobalPtAdvancedAPI_1"]
+        no_delete = true
+    )
+    {
+        rel products = </Render/OmniverseKit/HydraTextures/omni_kit_widget_viewport_ViewportTexture_0>
+    }
+
+    def "Vars"
+    {
+        def RenderVar "LdrColor" (
+            hide_in_stage_window = true
+            no_delete = true
+        )
+        {
+            uniform string sourceName = "LdrColor"
+        }
+    }
+}
+
+def PhysicsScene "physicsScene" (
+    prepend apiSchemas = ["PhysxSceneAPI"]
+)
+{
+    vector3f physics:gravityDirection = (0, 0, -1)
+    float physics:gravityMagnitude = 9.81
+    uniform token physxScene:broadphaseType = "MBP"
+    bool physxScene:enableCCD = 1
+    bool physxScene:enableGPUDynamics = 0
+    bool physxScene:enableStabilization = 1
+    uniform token physxScene:solverType = "TGS"
+}
+
+def Xform "manipulator_3dof" (
+    prepend apiSchemas = ["IsaacRobotAPI"]
+)
+{
+    string[] isaac:changelog
+    string isaac:description
+    token isaac:license
+    string isaac:namespace
+    prepend rel isaac:physics:robotJoints = [
+        </manipulator_3dof/joints/joint_0>,
+        </manipulator_3dof/joints/joint_1>,
+        </manipulator_3dof/joints/joint_2>,
+    ]
+    prepend rel isaac:physics:robotLinks = [
+        </manipulator_3dof/base_link>,
+        </manipulator_3dof/link_1>,
+        </manipulator_3dof/link_2>,
+        </manipulator_3dof/link_3>,
+    ]
+    token isaac:robotType
+    string isaac:source
+    string isaac:version
+    quatd xformOp:orient = (1, 0, 0, 0)
+    double3 xformOp:scale = (1, 1, 1)
+    double3 xformOp:translate = (0, 0, 0)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+    def Scope "Looks"
+    {
+        def Material "material_dark_grey"
+        {
+            token outputs:mdl:displacement.connect = </manipulator_3dof/Looks/material_dark_grey/Shader.outputs:out>
+            token outputs:mdl:surface.connect = </manipulator_3dof/Looks/material_dark_grey/Shader.outputs:out>
+            token outputs:mdl:volume.connect = </manipulator_3dof/Looks/material_dark_grey/Shader.outputs:out>
+
+            def Shader "Shader"
+            {
+                uniform token info:implementationSource = "sourceAsset"
+                uniform asset info:mdl:sourceAsset = @OmniPBR.mdl@
+                uniform token info:mdl:sourceAsset:subIdentifier = "OmniPBR"
+                color3f inputs:diffuse_color_constant = (0.2, 0.2, 0.2)
+                token outputs:out
+            }
+        }
+
+        def Material "material_light_grey"
+        {
+            token outputs:mdl:displacement.connect = </manipulator_3dof/Looks/material_light_grey/Shader.outputs:out>
+            token outputs:mdl:surface.connect = </manipulator_3dof/Looks/material_light_grey/Shader.outputs:out>
+            token outputs:mdl:volume.connect = </manipulator_3dof/Looks/material_light_grey/Shader.outputs:out>
+
+            def Shader "Shader"
+            {
+                uniform token info:implementationSource = "sourceAsset"
+                uniform asset info:mdl:sourceAsset = @OmniPBR.mdl@
+                uniform token info:mdl:sourceAsset:subIdentifier = "OmniPBR"
+                color3f inputs:diffuse_color_constant = (0.8, 0.8, 0.8)
+                token outputs:out
+            }
+        }
+
+        def Material "material_orange"
+        {
+            token outputs:mdl:displacement.connect = </manipulator_3dof/Looks/material_orange/Shader.outputs:out>
+            token outputs:mdl:surface.connect = </manipulator_3dof/Looks/material_orange/Shader.outputs:out>
+            token outputs:mdl:volume.connect = </manipulator_3dof/Looks/material_orange/Shader.outputs:out>
+
+            def Shader "Shader"
+            {
+                uniform token info:implementationSource = "sourceAsset"
+                uniform asset info:mdl:sourceAsset = @OmniPBR.mdl@
+                uniform token info:mdl:sourceAsset:subIdentifier = "OmniPBR"
+                color3f inputs:diffuse_color_constant = (1, 0.4, 0)
+                token outputs:out
+            }
+        }
+    }
+
+    def Scope "joints"
+    {
+        def PhysicsRevoluteJoint "joint_0" (
+            prepend apiSchemas = ["PhysicsJointStateAPI:angular", "PhysxJointAPI", "PhysicsDriveAPI:angular", "IsaacJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.01899017
+            float drive:angular:physics:maxForce = 150
+            float drive:angular:physics:stiffness = 47.475426
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            string isaac:nameOverride
+            float[] isaac:physics:AccelerationLimit
+            int isaac:physics:index
+            float[] isaac:physics:JerkLimit
+            int isaac:physics:Rot_X:DofOffset
+            int isaac:physics:Rot_Y:DofOffset
+            int isaac:physics:Rot_Z:DofOffset
+            int isaac:physics:Tr_X:DofOffset
+            int isaac:physics:Tr_Y:DofOffset
+            int isaac:physics:Tr_Z:DofOffset
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </manipulator_3dof/base_link>
+            rel physics:body1 = </manipulator_3dof/link_1>
+            float physics:breakForce = 3.4028235e38
+            float physics:breakTorque = 3.4028235e38
+            float physics:JointEquivalentInertia = 0.07596068
+            point3f physics:localPos0 = (0, 0, 0.1)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -179.99985
+            float physics:upperLimit = 179.99985
+            float physxJoint:maxJointVelocity = 114.59155
+        }
+
+        def PhysicsRevoluteJoint "joint_1" (
+            prepend apiSchemas = ["PhysicsJointStateAPI:angular", "PhysxJointAPI", "PhysicsDriveAPI:angular", "IsaacJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.10583918
+            float drive:angular:physics:maxForce = 120
+            float drive:angular:physics:stiffness = 264.59793
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            string isaac:nameOverride
+            float[] isaac:physics:AccelerationLimit
+            int isaac:physics:index
+            float[] isaac:physics:JerkLimit
+            int isaac:physics:Rot_X:DofOffset
+            int isaac:physics:Rot_Y:DofOffset
+            int isaac:physics:Rot_Z:DofOffset
+            int isaac:physics:Tr_X:DofOffset
+            int isaac:physics:Tr_Y:DofOffset
+            int isaac:physics:Tr_Z:DofOffset
+            uniform token physics:axis = "Y"
+            rel physics:body0 = </manipulator_3dof/link_1>
+            rel physics:body1 = </manipulator_3dof/link_2>
+            float physics:breakForce = 3.4028235e38
+            float physics:breakTorque = 3.4028235e38
+            float physics:JointEquivalentInertia = 0.4233567
+            point3f physics:localPos0 = (0, 0, 0.2)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -103.13239
+            float physics:upperLimit = 103.13239
+            float physxJoint:maxJointVelocity = 114.59155
+        }
+
+        def PhysicsRevoluteJoint "joint_2" (
+            prepend apiSchemas = ["PhysicsJointStateAPI:angular", "PhysxJointAPI", "PhysicsDriveAPI:angular", "IsaacJointAPI"]
+        )
+        {
+            float drive:angular:physics:damping = 0.14272633
+            float drive:angular:physics:maxForce = 80
+            float drive:angular:physics:stiffness = 356.81583
+            float drive:angular:physics:targetPosition = 0
+            uniform token drive:angular:physics:type = "force"
+            string isaac:nameOverride
+            float[] isaac:physics:AccelerationLimit
+            int isaac:physics:index
+            float[] isaac:physics:JerkLimit
+            int isaac:physics:Rot_X:DofOffset
+            int isaac:physics:Rot_Y:DofOffset
+            int isaac:physics:Rot_Z:DofOffset
+            int isaac:physics:Tr_X:DofOffset
+            int isaac:physics:Tr_Y:DofOffset
+            int isaac:physics:Tr_Z:DofOffset
+            uniform token physics:axis = "Y"
+            rel physics:body0 = </manipulator_3dof/link_2>
+            rel physics:body1 = </manipulator_3dof/link_3>
+            float physics:breakForce = 3.4028235e38
+            float physics:breakTorque = 3.4028235e38
+            float physics:JointEquivalentInertia = 0.5709053
+            point3f physics:localPos0 = (0, 0, 0.4)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -114.59155
+            float physics:upperLimit = 114.59155
+            float physxJoint:maxJointVelocity = 143.23944
+        }
+    }
+
+    def PhysicsFixedJoint "root_joint" (
+        prepend apiSchemas = ["PhysicsArticulationRootAPI", "PhysxArticulationAPI"]
+    )
+    {
+        rel physics:body1 = </manipulator_3dof/base_link>
+        point3f physics:localPos1 = (0, 0, 0)
+        quatf physics:localRot1 = (1, 0, 0, 0)
+        bool physxArticulation:enabledSelfCollisions = 0
+        int physxArticulation:solverPositionIterationCount = 32
+        int physxArticulation:solverVelocityIterationCount = 1
+    }
+
+    def Xform "base_link" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "IsaacLinkAPI", "PhysicsMassAPI"]
+    )
+    {
+        string isaac:nameOverride
+        point3f physics:centerOfMass = (0, 0, 0.05)
+        float3 physics:diagonalInertia = (0.03, 0.03, 0.05)
+        float physics:mass = 5
+        quatf physics:principalAxes = (1, 0, 0, 0)
+        quatd xformOp:orient = (1, 0, 0, 0)
+        double3 xformOp:scale = (1, 1, 1)
+        double3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        def Xform "visuals" (
+            instanceable = true
+            prepend references = </visuals/base_link>
+        )
+        {
+        }
+
+        def Xform "collisions" (
+            instanceable = true
+            prepend references = </colliders/base_link>
+        )
+        {
+        }
+    }
+
+    def Xform "link_1" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "IsaacLinkAPI", "PhysicsMassAPI"]
+    )
+    {
+        string isaac:nameOverride
+        point3f physics:centerOfMass = (0, 0, 0.1)
+        float3 physics:diagonalInertia = (0.015, 0.015, 0.01)
+        float physics:mass = 3
+        quatf physics:principalAxes = (1, 0, 0, 0)
+        quatd xformOp:orient = (1, 0, 0, 0)
+        double3 xformOp:scale = (1, 1, 1)
+        double3 xformOp:translate = (0, 0, 0.10000000149011612)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        def Xform "visuals" (
+            instanceable = true
+            prepend references = </visuals/link_1>
+        )
+        {
+        }
+
+        def Xform "collisions" (
+            instanceable = true
+            prepend references = </colliders/link_1>
+        )
+        {
+        }
+    }
+
+    def Xform "link_2" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "IsaacLinkAPI", "PhysicsMassAPI"]
+    )
+    {
+        string isaac:nameOverride
+        point3f physics:centerOfMass = (0, 0, 0.2)
+        float3 physics:diagonalInertia = (0.0346, 0.0346, 0.0026)
+        float physics:mass = 2.5
+        quatf physics:principalAxes = (1, 0, 0, 0)
+        quatd xformOp:orient = (1, 0, 0, 0)
+        double3 xformOp:scale = (1, 1, 1)
+        double3 xformOp:translate = (0, 0, 0.30000001192092896)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        def Xform "visuals" (
+            instanceable = true
+            prepend references = </visuals/link_2>
+        )
+        {
+        }
+
+        def Xform "collisions" (
+            instanceable = true
+            prepend references = </colliders/link_2>
+        )
+        {
+        }
+    }
+
+    def Xform "link_3" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "IsaacLinkAPI", "PhysicsMassAPI"]
+    )
+    {
+        string isaac:nameOverride
+        point3f physics:centerOfMass = (0, 0, 0.15)
+        float3 physics:diagonalInertia = (0.0117, 0.0117, 0.0009)
+        float physics:mass = 1.5
+        quatf physics:principalAxes = (1, 0, 0, 0)
+        quatd xformOp:orient = (1, 0, 0, 0)
+        double3 xformOp:scale = (1, 1, 1)
+        double3 xformOp:translate = (0, 0, 0.7000000476837158)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        def Xform "ee_link"
+        {
+            quatd xformOp:orient = (1, 0, 0, 0)
+            double3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0, 0, 0.30000001192092896)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+
+        def Xform "visuals" (
+            instanceable = true
+            prepend references = </visuals/link_3>
+        )
+        {
+        }
+
+        def Xform "collisions" (
+            instanceable = true
+            prepend references = </colliders/link_3>
+        )
+        {
+        }
+    }
+}
+
+def Scope "visuals"
+{
+    token visibility = "invisible"
+
+    def "base_link"
+    {
+        def Xform "mesh_0"
+        {
+            rel material:binding = </manipulator_3dof/Looks/material_dark_grey> (
+                bindMaterialAs = "strongerThanDescendants"
+            )
+            quatd xformOp:orient = (1, 0, 0, 0)
+            double3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0, 0, 0.05000000074505806)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Cylinder "cylinder"
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.15, -0.15, -0.05), (0.15, 0.15, 0.05)]
+                double height = 0.10000000149011612
+                double radius = 0.15000000596046448
+            }
+        }
+    }
+
+    def "link_1"
+    {
+        def Xform "mesh_0"
+        {
+            rel material:binding = </manipulator_3dof/Looks/material_orange> (
+                bindMaterialAs = "strongerThanDescendants"
+            )
+            quatd xformOp:orient = (1, 0, 0, 0)
+            double3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0, 0, 0.10000000149011612)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Cylinder "cylinder"
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.08, -0.08, -0.1), (0.08, 0.08, 0.1)]
+                double height = 0.20000000298023224
+                double radius = 0.07999999821186066
+            }
+        }
+    }
+
+    def "link_2"
+    {
+        def Xform "mesh_0"
+        {
+            rel material:binding = </manipulator_3dof/Looks/material_light_grey> (
+                bindMaterialAs = "strongerThanDescendants"
+            )
+            quatd xformOp:orient = (1, 0, 0, 0)
+            double3 xformOp:scale = (0.07999999821186066, 0.07999999821186066, 0.4000000059604645)
+            double3 xformOp:translate = (0, 0, 0.20000000298023224)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Cube "box"
+            {
+                float3[] extent = [(-0.04, -0.04, -0.2), (0.04, 0.04, 0.2)]
+                double size = 1
+            }
+        }
+    }
+
+    def "link_3"
+    {
+        def Xform "mesh_0"
+        {
+            rel material:binding = </manipulator_3dof/Looks/material_orange> (
+                bindMaterialAs = "strongerThanDescendants"
+            )
+            quatd xformOp:orient = (1, 0, 0, 0)
+            double3 xformOp:scale = (0.05999999865889549, 0.05999999865889549, 0.30000001192092896)
+            double3 xformOp:translate = (0, 0, 0.15000000596046448)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Cube "box"
+            {
+                float3[] extent = [(-0.03, -0.03, -0.15), (0.03, 0.03, 0.15)]
+                double size = 1
+            }
+        }
+    }
+}
+
+def Scope "colliders"
+{
+    token visibility = "invisible"
+
+    def Xform "base_link"
+    {
+        def Xform "mesh_0"
+        {
+            uniform token purpose = "guide"
+            quatd xformOp:orient = (1, 0, 0, 0)
+            double3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0, 0, 0.05000000074505806)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Cylinder "cylinder" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.15, -0.15, -0.05), (0.15, 0.15, 0.05)]
+                double height = 0.10000000149011612
+                double radius = 0.15000000596046448
+            }
+        }
+    }
+
+    def Xform "link_1"
+    {
+        def Xform "mesh_0"
+        {
+            uniform token purpose = "guide"
+            quatd xformOp:orient = (1, 0, 0, 0)
+            double3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0, 0, 0.10000000149011612)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Cylinder "cylinder" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.08, -0.08, -0.1), (0.08, 0.08, 0.1)]
+                double height = 0.20000000298023224
+                double radius = 0.07999999821186066
+            }
+        }
+    }
+
+    def Xform "link_2"
+    {
+        def Xform "mesh_0"
+        {
+            uniform token purpose = "guide"
+            quatd xformOp:orient = (1, 0, 0, 0)
+            double3 xformOp:scale = (0.07999999821186066, 0.07999999821186066, 0.4000000059604645)
+            double3 xformOp:translate = (0, 0, 0.20000000298023224)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Cube "box" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                float3[] extent = [(-0.04, -0.04, -0.2), (0.04, 0.04, 0.2)]
+                double size = 1
+            }
+        }
+    }
+
+    def Xform "link_3"
+    {
+        def Xform "mesh_0"
+        {
+            uniform token purpose = "guide"
+            quatd xformOp:orient = (1, 0, 0, 0)
+            double3 xformOp:scale = (0.05999999865889549, 0.05999999865889549, 0.30000001192092896)
+            double3 xformOp:translate = (0, 0, 0.15000000596046448)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Cube "box" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+            )
+            {
+                float3[] extent = [(-0.03, -0.03, -0.15), (0.03, 0.03, 0.15)]
+                double size = 1
+            }
+        }
+    }
+
+    def PhysicsCollisionGroup "robotCollisionGroup"
+    {
+        prepend rel collection:colliders:includes = </manipulator_3dof>
+    }
+
+    def PhysicsCollisionGroup "collidersCollisionGroup"
+    {
+        prepend rel collection:colliders:includes = </colliders>
+        prepend rel physics:filteredGroups = </colliders/robotCollisionGroup>
+    }
+}
+
+def Scope "meshes"
+{
+    token visibility = "invisible"
+}
+

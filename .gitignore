@@ -2,5 +2,6 @@ __pycache__/
 *.pyc
 .DS_Store
 results/
+결과/
 captures/
 .venv/

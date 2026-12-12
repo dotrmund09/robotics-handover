@@ -1,18 +1,15 @@
 {
-  "published_scope": "All files under the vault's 인수인계 directory; no private vault history",
-  "source_file_count": 21,
+  "published_scope": "Selected robotics handover code, models, notes, and teaching images; runtime outputs and private vault history excluded",
+  "source_file_count": 71,
   "upstream_code_repository": "gist-ailab/AILAB-summer-school-2026",
   "upstream_code_reference": "bc1c23860ec8db0482c285e614233705d4f04be1",
-  "outside_vault_note_references_not_included": [
-    "1주차 MATLAB 코드 분류",
-    "1주차 Vision 자료와 코드 대응"
-  ],
+  "outside_vault_note_references_not_included": [],
   "files": [
     {
       "path": "인수인계/AGENTS.md",
-      "size_bytes": 1267,
-      "sha256": "0135e9cd43a351da88cfdb784c52f088e3590a699e3a4bdc018bcd76ff58999a",
-      "source_sha256": "0135e9cd43a351da88cfdb784c52f088e3590a699e3a4bdc018bcd76ff58999a",
+      "size_bytes": 2426,
+      "sha256": "2200b548675d4dab3117af32670a43e60ded505197ee6e49d5290e90a8df4da5",
+      "source_sha256": "2200b548675d4dab3117af32670a43e60ded505197ee6e49d5290e90a8df4da5",
       "markdown_exported": true
     },
     {
@@ -52,9 +49,9 @@
     },
     {
       "path": "인수인계/Isaac Sim study/1주차 COMPUTER VISION/00 안내사항.md",
-      "size_bytes": 7120,
-      "sha256": "33d5333c6431152a6b3c6e5488761b09e58545090af605165d9bc671811f7843",
-      "source_sha256": "ab79bd121e05c0a2dedb05c97b2eb6404eda5d4b4eaddd1b5fa9a804b3407426",
+      "size_bytes": 3454,
+      "sha256": "779ddce4205f5e162b3be7b20da22ef1dde012c18fc512f54aac37ba7881c0d4",
+      "source_sha256": "f06c05862c3af3861fde674a47fa650ec12983435de738fb36593fe583c2c836",
       "markdown_exported": true
     },
     {
@@ -65,6 +62,20 @@
       "markdown_exported": true
     },
     {
+      "path": "인수인계/Isaac Sim study/1주차 COMPUTER VISION/자료/PointCloud_Fusion_결과화면.png",
+      "size_bytes": 26450,
+      "sha256": "bfd3542190629f9bce6e09a2c2cef41752ad5cebdec2e20b8b22a59cc3112f10",
+      "source_sha256": "bfd3542190629f9bce6e09a2c2cef41752ad5cebdec2e20b8b22a59cc3112f10",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/1주차 COMPUTER VISION/자료/RGB-D_촬영_IsaacSim_화면.png",
+      "size_bytes": 701638,
+      "sha256": "92ba6bc8967d67937ac9f2cb626a715a73e57a585da437be9eb86c0c4b82f82b",
+      "source_sha256": "92ba6bc8967d67937ac9f2cb626a715a73e57a585da437be9eb86c0c4b82f82b",
+      "markdown_exported": false
+    },
+    {
       "path": "인수인계/Isaac Sim study/1주차 COMPUTER VISION/자료/isaacsim 여름방학 스터디 1주차.pdf",
       "size_bytes": 2244266,
       "sha256": "9858bc6f203107fb39891a562886ea2828c4d37045dffe6c171050be16ed2898",
@@ -72,10 +83,17 @@
       "markdown_exported": false
     },
     {
+      "path": "인수인계/Isaac Sim study/1주차 COMPUTER VISION/자료/isaacsim_1주차_p17_카메라배치.png",
+      "size_bytes": 365223,
+      "sha256": "acd2e16137c24cf54f2d63dceb7ae24f85f1f252fe7a194656ed965ed8e0ccdd",
+      "source_sha256": "acd2e16137c24cf54f2d63dceb7ae24f85f1f252fe7a194656ed965ed8e0ccdd",
+      "markdown_exported": false
+    },
+    {
       "path": "인수인계/Isaac Sim study/1주차 COMPUTER VISION/코드/01 코드 설명.md",
-      "size_bytes": 9517,
-      "sha256": "1ef6d5b60ccbe283ecd3a51cd1f1bb78963660d26abeb5cec37529a80ce3ee7b",
-      "source_sha256": "2f438c51d2743e50e3adff0ccdfab8a882645a510f49424ab10f9aaffb5c5b23",
+      "size_bytes": 13734,
+      "sha256": "aaac4f160a93f6f4fd623326aeea61b854a95cdf04967f8f35d6f3389f733ebe",
+      "source_sha256": "323963e81d83b56e5fa2b1aa86abf4d299b9823d0faccad04be6b2bb8e0d7612",
       "markdown_exported": true
     },
     {
@@ -94,10 +112,339 @@
     },
     {
       "path": "인수인계/Isaac Sim study/2주차 Model-based Control/00 안내사항.md",
-      "size_bytes": 1600,
-      "sha256": "f9565fb8057fa30f6454074287e1f5b19165cb0a0401b15ca9a0cc6c3d2e687a",
-      "source_sha256": "bf20b8c74ece6dd484264bc86dd0cc680ea1968a2fdcdfd626913fb9f00bcd82",
+      "size_bytes": 2767,
+      "sha256": "b3a430974629bee76042fca0e312c94ff70aabfe053de81b9b0eea90ad20b0f7",
+      "source_sha256": "e7543c574fcbb4d9139fa02ff15b3c507b7a44d475f7dd04037ea3a1a0cf7bae",
       "markdown_exported": true
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/AGENTS.md",
+      "size_bytes": 921,
+      "sha256": "1e264f8de803d980a4f18ad3948b640e234f034d6fb7d6979e3c3f083a3ac744",
+      "source_sha256": "1e264f8de803d980a4f18ad3948b640e234f034d6fb7d6979e3c3f083a3ac744",
+      "markdown_exported": true
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/자료/GUI 검증 결과.md",
+      "size_bytes": 6083,
+      "sha256": "9951008490d06a87e34fa49b7f6cb829c8770d0d7c23b632154a69840a543eef",
+      "source_sha256": "abd2cac7c58792628bf63216913407d46532fab72b53b4c738f17e04b6b837f7",
+      "markdown_exported": true
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/자료/MATLAB Python 변환 검증.md",
+      "size_bytes": 4779,
+      "sha256": "c58e2f13072de2206509b0195c988e907845f759703d77302ca2b44e56e7eeb8",
+      "source_sha256": "785811956e3f740c5d0598e1fdca824576750d9d8a2d5e98420f0dcdcd0ff69c",
+      "markdown_exported": true
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/자료/isaacsim 여름방학 스터디 2주차_최종.pdf",
+      "size_bytes": 4229975,
+      "sha256": "15fc183c5981e4b875eca9e3090f697322a0be7e293af4420749ebccf9802620",
+      "source_sha256": "15fc183c5981e4b875eca9e3090f697322a0be7e293af4420749ebccf9802620",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/자료/번호 정리 및 실행 확인.md",
+      "size_bytes": 3639,
+      "sha256": "bac2c07f1fe935723268ebe99ba23c0ed5412ebc5a569f7c4233c5f53548ca1c",
+      "source_sha256": "c9d010d28c4274346c897ecfa370ee7a3b5e7c3dd23946302ee86e75a590e913",
+      "markdown_exported": true
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/자료/이미지/2.01_01_scene.png",
+      "size_bytes": 646013,
+      "sha256": "581888844b867ffac1f317ed7d062d698c079ac07744eea288db9e55eaac1c46",
+      "source_sha256": "581888844b867ffac1f317ed7d062d698c079ac07744eea288db9e55eaac1c46",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/자료/이미지/2.02_01_scene.png",
+      "size_bytes": 646950,
+      "sha256": "e6b6dec1f0b80ac681319da21046634f59b204f39451f889aab96b461c0b4a20",
+      "source_sha256": "e6b6dec1f0b80ac681319da21046634f59b204f39451f889aab96b461c0b4a20",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/자료/이미지/2.03_01_scene.png",
+      "size_bytes": 659787,
+      "sha256": "d515abf659cfa99afdeb00a37d37e648ce9ed5f7142bd8682b8871f38e092f7f",
+      "source_sha256": "d515abf659cfa99afdeb00a37d37e648ce9ed5f7142bd8682b8871f38e092f7f",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/자료/이미지/2.04_01_scene.png",
+      "size_bytes": 658879,
+      "sha256": "0f20f2002994771043d8d183a336643c8a8d7e2af1124a74162bb685ccf94813",
+      "source_sha256": "0f20f2002994771043d8d183a336643c8a8d7e2af1124a74162bb685ccf94813",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/자료/이미지/2.05_01_scene.png",
+      "size_bytes": 623002,
+      "sha256": "29d9deacd759e043c1eabab00f26fba06ba26c0b6f723b5bbb332b1a11038a2b",
+      "source_sha256": "29d9deacd759e043c1eabab00f26fba06ba26c0b6f723b5bbb332b1a11038a2b",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/자료/이미지/2.06_01_joint_tracking.png",
+      "size_bytes": 164182,
+      "sha256": "681e46ab86926afd263846e185e900dc9eaae9e96850022d04a3061f7078bdbc",
+      "source_sha256": "681e46ab86926afd263846e185e900dc9eaae9e96850022d04a3061f7078bdbc",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/자료/이미지/2.07_01_joint_tracking.png",
+      "size_bytes": 440493,
+      "sha256": "2aeb944dd7eea512851e7ca0502837238142ecc1cc5e1ab55a0c8f89adf2da1d",
+      "source_sha256": "2aeb944dd7eea512851e7ca0502837238142ecc1cc5e1ab55a0c8f89adf2da1d",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/자료/이미지/2.08_01_joint_tracking.png",
+      "size_bytes": 452083,
+      "sha256": "5f1d25af0087db7cbd88d820d80cd43b27248b6f766eae93bc5a49cf35b60212",
+      "source_sha256": "5f1d25af0087db7cbd88d820d80cd43b27248b6f766eae93bc5a49cf35b60212",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/자료/이미지/2.09_01_joint_tracking.png",
+      "size_bytes": 153050,
+      "sha256": "b83cbe13ee2c27a5f714dce6d90536d9aef83ffefa6fcdddaf27e5d506340fd7",
+      "source_sha256": "b83cbe13ee2c27a5f714dce6d90536d9aef83ffefa6fcdddaf27e5d506340fd7",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/자료/이미지/2.10_01_ee_path.png",
+      "size_bytes": 188672,
+      "sha256": "a88ed58f1641e720714b9b59746b82df5a1d4edec72f0ca7c08fd1723b31ab8a",
+      "source_sha256": "a88ed58f1641e720714b9b59746b82df5a1d4edec72f0ca7c08fd1723b31ab8a",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/자료/이미지/2.11_01_ee_path.png",
+      "size_bytes": 191573,
+      "sha256": "6ea46b0df0edf31d360b3d3cee192bd76ffe93b898d043f075183e9d98d1606e",
+      "source_sha256": "6ea46b0df0edf31d360b3d3cee192bd76ffe93b898d043f075183e9d98d1606e",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/자료/이미지/2.12_01_robot.png",
+      "size_bytes": 359311,
+      "sha256": "f809b49873a7222f6924ceda524be9af220d4f1fadab0b3380c7284bfcfd9b55",
+      "source_sha256": "f809b49873a7222f6924ceda524be9af220d4f1fadab0b3380c7284bfcfd9b55",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/자료/이미지/2.12_02_profile.png",
+      "size_bytes": 44901,
+      "sha256": "1f5e7ec480eb57bbe59993667fbf88dbe98e3582dacb9ad74e0be769a1edbdbf",
+      "source_sha256": "1f5e7ec480eb57bbe59993667fbf88dbe98e3582dacb9ad74e0be769a1edbdbf",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/자료/이미지/2.13_01_joint_states.png",
+      "size_bytes": 106556,
+      "sha256": "0a98c08378db11388a485a7ff7604cf90d8797dae8ac4b4531db57573d66bfe4",
+      "source_sha256": "0a98c08378db11388a485a7ff7604cf90d8797dae8ac4b4531db57573d66bfe4",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/자료/이미지/2.14_01_tracking_error.png",
+      "size_bytes": 94542,
+      "sha256": "a8bd15b4141ab63999a7e40d2204b81d229bddd938a22ad79d78d5d07652e2cf",
+      "source_sha256": "a8bd15b4141ab63999a7e40d2204b81d229bddd938a22ad79d78d5d07652e2cf",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/자료/이미지/2.15_01_joint_states.png",
+      "size_bytes": 174010,
+      "sha256": "c5967fea86ee822061e5da15611d2f0089aacd79fef1e4015a9d575b4041f66e",
+      "source_sha256": "c5967fea86ee822061e5da15611d2f0089aacd79fef1e4015a9d575b4041f66e",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/자료/이미지/2.15_02_tracking_error.png",
+      "size_bytes": 66039,
+      "sha256": "51f981ec769b19ae86e5f3951553c2c44fd333bddba7b9405e7b1b7c87aef7ae",
+      "source_sha256": "51f981ec769b19ae86e5f3951553c2c44fd333bddba7b9405e7b1b7c87aef7ae",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/자료/이미지/2.16_01_comparison.png",
+      "size_bytes": 115724,
+      "sha256": "9ee1fd7550dc9c9e050c46f356df42a86def9440de12b2ec9490b7d585061463",
+      "source_sha256": "9ee1fd7550dc9c9e050c46f356df42a86def9440de12b2ec9490b7d585061463",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/자료/파일별 검증 결과.md",
+      "size_bytes": 7539,
+      "sha256": "0d3125e971c1dfd5860e223928097609ee2e8ff57120b9c449be5e9f4addbc27",
+      "source_sha256": "a067ac31fb4d8bb2bb63fb68e93d51397752690545c475ac727a3be46807d460",
+      "markdown_exported": true
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/코드/01 코드 설명.md",
+      "size_bytes": 8196,
+      "sha256": "4803e55d5100d8b967c64f2813ffa7b2ffbc9912b287bf600c4ec67b1477c8ce",
+      "source_sha256": "9138b764ed80d066b2c53978c2cfc696a3c8be7236691f6feb6fa93d2106ea55",
+      "markdown_exported": true
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/코드/02 Python 실습.md",
+      "size_bytes": 4822,
+      "sha256": "b01a331d3175d546a36c8e9a9766f52210a503c6b68b6b3d76fb1caaf8e56681",
+      "source_sha256": "fc013ad11d986620068977138a1bdd14619734d858c896a3284bf365af26f74f",
+      "markdown_exported": true
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/코드/model/3dof_custom_manipulator/custom_3dof_manipulator.usd",
+      "size_bytes": 24277,
+      "sha256": "134eefe5670a8d63fd691c572d94b004f09f1e2f9c8012af7a2300ae91c81814",
+      "source_sha256": "134eefe5670a8d63fd691c572d94b004f09f1e2f9c8012af7a2300ae91c81814",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/코드/python/_core.py",
+      "size_bytes": 9688,
+      "sha256": "683d1bf2b55b579dd5584364b2a99aa18644d704ad47111c6b580ff1aeab2e6c",
+      "source_sha256": "683d1bf2b55b579dd5584364b2a99aa18644d704ad47111c6b580ff1aeab2e6c",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/코드/python/_plots.py",
+      "size_bytes": 8793,
+      "sha256": "b6e005bd2671949e767b5db6631fc3388be248ded235feaa7fdd532f1cad5863",
+      "source_sha256": "b6e005bd2671949e767b5db6631fc3388be248ded235feaa7fdd532f1cad5863",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/코드/python/_run.py",
+      "size_bytes": 3672,
+      "sha256": "396a6ab577d246deaa3e7e7f49047d7a8d3e687d0ba678e9e2e3a5c8f2cfdaef",
+      "source_sha256": "396a6ab577d246deaa3e7e7f49047d7a8d3e687d0ba678e9e2e3a5c8f2cfdaef",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/코드/python/model_based_control_2.01_move_ab.py",
+      "size_bytes": 5923,
+      "sha256": "88d6f44c36ee1824c866c2f7d6f34802199fd70aebc74fadc486c76e06cb7405",
+      "source_sha256": "88d6f44c36ee1824c866c2f7d6f34802199fd70aebc74fadc486c76e06cb7405",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/코드/python/model_based_control_2.02_move_sin.py",
+      "size_bytes": 6294,
+      "sha256": "3ff1971952cb0087f937eb9e7b222473737089a227bb6eca88d7681972578e30",
+      "source_sha256": "3ff1971952cb0087f937eb9e7b222473737089a227bb6eca88d7681972578e30",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/코드/python/model_based_control_2.03_read_ee.py",
+      "size_bytes": 8320,
+      "sha256": "01bddb950d0943560a357271a09cf69d8f6dd118f491eaa9cd3b13bffdee675c",
+      "source_sha256": "01bddb950d0943560a357271a09cf69d8f6dd118f491eaa9cd3b13bffdee675c",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/코드/python/model_based_control_2.04_forward_kinematics.py",
+      "size_bytes": 14793,
+      "sha256": "1b89435eb7d5cc6e22532750516a4c2434acf22616c17b69776206c3ec5a8cd8",
+      "source_sha256": "1b89435eb7d5cc6e22532750516a4c2434acf22616c17b69776206c3ec5a8cd8",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/코드/python/model_based_control_2.05_inverse_kinematics.py",
+      "size_bytes": 21045,
+      "sha256": "f1d45fe0352504f2228020bd651841a9353ffc26fccc69bbeb41860d4a90c404",
+      "source_sha256": "f1d45fe0352504f2228020bd651841a9353ffc26fccc69bbeb41860d4a90c404",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/코드/python/model_based_control_2.06_pd_step.py",
+      "size_bytes": 47228,
+      "sha256": "1bc5bdb416f14d047e0d88cad4806c4f7acc627439152e98c1d2d25dd6fd6bcc",
+      "source_sha256": "1bc5bdb416f14d047e0d88cad4806c4f7acc627439152e98c1d2d25dd6fd6bcc",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/코드/python/model_based_control_2.07_pd_limited.py",
+      "size_bytes": 27986,
+      "sha256": "9444370f5b74eaebebd9f537471d88c3df72c477e44381412a4005508cb8ad1d",
+      "source_sha256": "9444370f5b74eaebebd9f537471d88c3df72c477e44381412a4005508cb8ad1d",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/코드/python/model_based_control_2.08_pd_unlimited.py",
+      "size_bytes": 31158,
+      "sha256": "ebbbb929dc8a8152e9201e32bd32acd6b7a93117b33588ea4c5b30a8ba4ef3ad",
+      "source_sha256": "ebbbb929dc8a8152e9201e32bd32acd6b7a93117b33588ea4c5b30a8ba4ef3ad",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/코드/python/model_based_control_2.09_pd_gravity_off.py",
+      "size_bytes": 28110,
+      "sha256": "52f94d379d0271cbd5b63b3427e912a7f0fbb0d2f35a3a5fd9ade48f51282ab0",
+      "source_sha256": "52f94d379d0271cbd5b63b3427e912a7f0fbb0d2f35a3a5fd9ade48f51282ab0",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/코드/python/model_based_control_2.10_trajectory_pd.py",
+      "size_bytes": 22951,
+      "sha256": "835e7f5c1d10232eb2cc92761caaf1bdbbae8cac311b377bfca7d5cc3e9bed92",
+      "source_sha256": "835e7f5c1d10232eb2cc92761caaf1bdbbae8cac311b377bfca7d5cc3e9bed92",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/코드/python/model_based_control_2.11_trajectory_gravity.py",
+      "size_bytes": 28069,
+      "sha256": "5bf07fb60b8c659c91ecb38c0ce08098d1a3de57856e9cdee84c543266a133f0",
+      "source_sha256": "5bf07fb60b8c659c91ecb38c0ce08098d1a3de57856e9cdee84c543266a133f0",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/코드/python/model_based_control_2.12_cartesian.py",
+      "size_bytes": 139,
+      "sha256": "50f788324ec485fdc35bfc9fad39047457b4350d5f97f111081c882d8fc06d4d",
+      "source_sha256": "50f788324ec485fdc35bfc9fad39047457b4350d5f97f111081c882d8fc06d4d",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/코드/python/model_based_control_2.13_joint_trapezoidal.py",
+      "size_bytes": 175,
+      "sha256": "d54e62a2889d1680ad2a064be99536e1d927dbd66007c3e8791cafe860966323",
+      "source_sha256": "d54e62a2889d1680ad2a064be99536e1d927dbd66007c3e8791cafe860966323",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/코드/python/model_based_control_2.14_joint_pd.py",
+      "size_bytes": 152,
+      "sha256": "89f2b2ffe4be783c62976ed6d7bee8006e2360dbdd03e55301e9819858ef8702",
+      "source_sha256": "89f2b2ffe4be783c62976ed6d7bee8006e2360dbdd03e55301e9819858ef8702",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/코드/python/model_based_control_2.15_joint_pd_hold.py",
+      "size_bytes": 179,
+      "sha256": "f3f1df8f791d164b1cafd999439462daa85d5208b3ff4a1d1dcb381f4f49d57c",
+      "source_sha256": "f3f1df8f791d164b1cafd999439462daa85d5208b3ff4a1d1dcb381f4f49d57c",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/코드/python/model_based_control_2.16_controller_comparison.py",
+      "size_bytes": 199,
+      "sha256": "018a2de59c26860a608351c3675f8100343a500e476633c700a2bccef3ae05b2",
+      "source_sha256": "018a2de59c26860a608351c3675f8100343a500e476633c700a2bccef3ae05b2",
+      "markdown_exported": false
+    },
+    {
+      "path": "인수인계/Isaac Sim study/2주차 Model-based Control/코드/python/requirements.txt",
+      "size_bytes": 48,
+      "sha256": "ddfd755d2cf8323f7c0a4b6b1db8a7258b3246b13fffad41eb3c4b4394dfe049",
+      "source_sha256": "ddfd755d2cf8323f7c0a4b6b1db8a7258b3246b13fffad41eb3c4b4394dfe049",
+      "markdown_exported": false
     },
     {
       "path": "인수인계/Isaac Sim study/3주차 Learning-based Control/00 안내사항.md",
